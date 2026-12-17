@@ -10,8 +10,13 @@ A thin layer over the [dotmeow](https://github.com/meowshed/dotmeow) shared modu
 init.star            # shared base (work machine): dotmeow + AI tools + a few base apps
 local.star.personal  # home-only apps (committed profile — symlink to local.star on the home box)
 deps.mod             # module declaration + dotmeow dependency
-components/          # personal components (codex, xcode, brew-extras, godot-gamedev)
+components/          # personal components: codex, xcode, brew-extras, go-extras,
+                     # mise-extras, and godot-gamedev (home only, from local.star.personal)
 ```
+
+`meowctl` also writes files here that are not committed: `state.toml`,
+`installed.lock`, `deps.lock` and `state/` hold what this machine applied and
+answered. `.gitignore` lists them.
 
 ## Two machines, one repo
 
@@ -33,4 +38,4 @@ To change the home profile, edit `local.star.personal` (committed, shared) — t
 
 ## License
 
-MIT
+MIT, in [LICENSE](LICENSE).
