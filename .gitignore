@@ -9,5 +9,11 @@ rollback.jsonl
 state.toml
 installed.lock
 
+# Claude Code's per-machine permission grants
+.claude/settings.local.json
+
+# per-machine component state, such as a declined prompt
+state/
+
 # macOS
 .DS_Store
