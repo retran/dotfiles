@@ -15,16 +15,19 @@ component("@dotmeow")
 
 # --- AI tools ---
 
+# Claude Code comes from dotmeow (its claude-cli component).
 component("@stdlib//components/opencode")
-component("@stdlib//components/claude-code")
 component("codex")
 
 # --- languages / build ---
 
-component("@stdlib//components/go")
+# The development bundles bring each language's server and linter too, which
+# meowvim configures: gopls and golangci-lint, ruff and pyright.
+component("@stdlib//bundles/go-development")
+component("go-extras")
 component("@stdlib//components/node")
-component("@stdlib//components/python")
-component("@stdlib//components/uv")
+component("@stdlib//bundles/python-development")
+component("@stdlib//components/rust")
 component("@stdlib//components/gradle")
 component("@stdlib//components/maven")
 
@@ -33,13 +36,12 @@ component("@stdlib//components/maven")
 component("@stdlib//components/git")
 component("@stdlib//components/tig")
 component("brew-extras")
+component("mise-extras")
 
 # --- Mac App Store (base) ---
 
 component("@stdlib//components/kindle")
 component("@stdlib//components/runcat")
 component("@stdlib//components/24hr_wallpaper")
-component("@stdlib//components/keynote")
-component("@stdlib//components/numbers")
-component("@stdlib//components/pages")
 component("xcode")
+# Keynote, Numbers and Pages come from dotmeow's modern-macos bundle.
